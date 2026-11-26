@@ -1,0 +1,10 @@
+{
+  "name": "kr-ad-creative",
+  "version": "0.1.0",
+  "description": "한국어 메타 광고 소재: JSON 한 파일로 단일 이미지, 캐러셀, 접촉 시트(1080x1350 PNG)를 뽑는 도구",
+  "type": "module",
+  "bin": { "kr-ad": "kr-ad.mjs" },
+  "scripts": { "test": "node --test test/kr-ad.test.mjs", "sample": "node kr-ad.mjs examples/sample.json -o out" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
